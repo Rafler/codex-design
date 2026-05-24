@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.log
+
+plugins/codex-design/.codex-design/
+plugins/codex-design/artifacts/

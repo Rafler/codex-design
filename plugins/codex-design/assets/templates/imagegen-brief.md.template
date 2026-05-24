@@ -1,0 +1,99 @@
+# Image Generation Brief: {{PROJECT_NAME}}
+
+## Metadata
+
+- Owner: {{OWNER_NAME}}
+- Date: {{DATE_ISO}}
+- Status: {{STATUS}}
+- Output directory: {{OUTPUT_DIRECTORY}}
+- Asset purpose: {{ASSET_PURPOSE}}
+
+## Objective
+
+{{IMAGE_OBJECTIVE}}
+
+## Prompt
+
+{{IMAGE_PROMPT}}
+
+## Design System Context
+
+- DESIGN.md source: {{DESIGN_MD_SOURCE}}
+- Component gallery reference: {{COMPONENT_GALLERY_REFERENCE}}
+- Source evidence summary: {{SOURCE_EVIDENCE_SUMMARY}}
+
+### Exact Color Tokens
+
+{{EXACT_COLOR_TOKENS}}
+
+### Typography Tokens
+
+{{TYPOGRAPHY_TOKENS}}
+
+### Spacing Tokens
+
+{{SPACING_TOKENS}}
+
+### Radius Tokens
+
+{{RADIUS_TOKENS}}
+
+### Component Tokens And Rules
+
+{{COMPONENT_TOKENS_AND_RULES}}
+
+### Canonical DESIGN.md Sections
+
+{{CANONICAL_DESIGN_MD_SECTIONS}}
+
+## Negative Prompt
+
+{{NEGATIVE_PROMPT}}
+
+## Subject
+
+- Primary subject: {{PRIMARY_SUBJECT}}
+- Secondary subject: {{SECONDARY_SUBJECT}}
+- Setting: {{SETTING}}
+- Action: {{ACTION}}
+- Mood: {{MOOD}}
+
+## Style
+
+- Medium: {{MEDIUM}}
+- Visual style: {{VISUAL_STYLE}}
+- Lighting: {{LIGHTING}}
+- Camera: {{CAMERA}}
+- Composition: {{COMPOSITION}}
+- Color palette: {{COLOR_PALETTE}}
+
+## Output Requirements
+
+- File name: {{FILE_NAME}}
+- Aspect ratio: {{ASPECT_RATIO}}
+- Width: {{WIDTH_PX}}
+- Height: {{HEIGHT_PX}}
+- Rendering mode: design-system-exact-ui-rendering
+- Background: {{BACKGROUND_REQUIREMENT}}
+- Transparency: {{TRANSPARENCY_REQUIREMENT}}
+- File format: {{FILE_FORMAT}}
+
+## Brand And Compliance
+
+- Brand constraints: {{BRAND_CONSTRAINTS}}
+- Content restrictions: {{CONTENT_RESTRICTIONS}}
+- Legal restrictions: {{LEGAL_RESTRICTIONS}}
+- Attribution requirements: {{ATTRIBUTION_REQUIREMENTS}}
+
+## Quality Bar
+
+- Must include: {{MUST_INCLUDE}}
+- Must avoid: {{MUST_AVOID}}
+- Must be a token-faithful UI rendering, not concept art: {{EXACT_RENDERING_REQUIREMENT}}
+- Review criteria: {{REVIEW_CRITERIA}}
+
+## Variants
+
+- Variant one: {{VARIANT_ONE}}
+- Variant two: {{VARIANT_TWO}}
+- Variant three: {{VARIANT_THREE}}

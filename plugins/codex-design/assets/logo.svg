@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-label="Codex Design logo">
+  <rect width="320" height="96" rx="18" fill="#0F172A"/>
+  <rect x="24" y="24" width="48" height="48" rx="12" fill="#2563EB"/>
+  <path d="M34 38h28v6H34zM34 48h16v6H34zM34 58h28v6H34z" fill="#FFFFFF"/>
+  <text x="92" y="57" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Codex Design</text>
+</svg>

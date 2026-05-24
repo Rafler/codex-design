@@ -1,0 +1,20 @@
+{
+  "name": "local-design-plugins",
+  "interface": {
+    "displayName": "Local Design Plugins"
+  },
+  "plugins": [
+    {
+      "name": "codex-design",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Design"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "codex-design",
+  "version": "0.1.4",
+  "private": true,
+  "type": "module",
+  "description": "Open-source Codex plugin for DESIGN.md generation and design-system-based image generation.",
+  "author": "Andrii Myroniuk",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rafler/codex-design.git"
+  },
+  "scripts": {
+    "check:prereqs": "node scripts/check-prereqs.mjs --strict --require imagegen,imagegen-cli",
+    "check:imagegen-cli": "node scripts/check-prereqs.mjs --strict --require imagegen-cli",
+    "validate:manifest": "node scripts/validate-manifest.mjs --strict",
+    "validate:skills": "node scripts/validate-skills.mjs",
+    "validate:templates": "node scripts/validate-templates.mjs",
+    "validate:core": "node scripts/validate-all.mjs --strict --skip prereqs",
+    "validate": "node scripts/validate-all.mjs --strict",
+    "test": "node --test",
+    "design:lint": "node scripts/design-md.mjs lint --file DESIGN.md",
+    "design:export:dtcg": "node scripts/design-md.mjs export --format dtcg --file DESIGN.md --out assets/generated/tokens.dtcg.json",
+    "design:export:tailwind": "node scripts/design-md.mjs export --format tailwind --file DESIGN.md --out assets/generated/tailwind.design.cjs",
+    "extract": "node scripts/extract-design-sources.mjs --repo ../.. --out ../../.codex-design",
+    "synthesize": "node scripts/synthesize-design-md.mjs --source-map ../../.codex-design/source-map.json --out ../../DESIGN.md",
+    "agentic:prepare": "node scripts/prepare-agentic-import.mjs --source-map .codex-design/source-map.json --out .codex-design/agentic-import --reports .codex-design/evidence/agent-reports",
+    "agentic:merge": "node scripts/merge-agent-reports.mjs --source-map .codex-design/source-map.json --reports .codex-design/evidence/agent-reports",
+    "gallery": "node scripts/build-component-gallery.mjs --file DESIGN.md --out artifacts/codex-design/component-gallery",
+    "current-design-system": "node scripts/build-component-gallery.mjs --file DESIGN.md --out artifacts/codex-design/component-gallery",
+    "visual-target": "node scripts/build-visual-target.mjs --file DESIGN.md --out artifacts/codex-design/visual-target --imagegen-mode cli-fallback"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

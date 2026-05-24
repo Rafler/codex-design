@@ -1,0 +1,47 @@
+{
+  "name": "codex-design",
+  "version": "0.1.4",
+  "description": "Generate DESIGN.md systems, prompts, UI images, browser HTML captures, and React shadcn implementations in Codex.",
+  "author": {
+    "name": "Andrii Myroniuk",
+    "url": "https://github.com/Rafler"
+  },
+  "homepage": "https://github.com/Rafler/codex-design",
+  "repository": "https://github.com/Rafler/codex-design",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "design-md",
+    "imagegen",
+    "ui-mockup",
+    "browser-html",
+    "prompt-engineering",
+    "taste-design",
+    "react",
+    "shadcn-ui"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Design",
+    "shortDescription": "Generate DESIGN.md, prompts, UI images, browser HTML captures, and React shadcn builds.",
+    "longDescription": "Codex Design discovers repo styling, source-code design systems, assets, screenshots, browser HTML captures, and user notes; synthesizes honest or opinionated DESIGN.md files; enhances prompts; builds a visual component-system gallery; prepares or runs Image Gen prompts for token-faithful UI mockup images; and builds selected generated images into React implementations with shadcn/ui. It intentionally does not package Figma, slide, browser-validation-only, or non-React handoff workflows.",
+    "developerName": "Andrii Myroniuk",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Rafler/codex-design",
+    "privacyPolicyURL": "https://github.com/Rafler/codex-design/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/Rafler/codex-design/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Use codex-design to generate DESIGN.md for this repo.",
+      "Use codex-design to enhance this UI prompt.",
+      "Use codex-design to build this generated image with React and shadcn."
+    ],
+    "brandColor": "#2563EB",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "{{PLUGIN_NAME}}",
+  "version": "{{PLUGIN_VERSION}}",
+  "description": "{{PLUGIN_DESCRIPTION}}",
+  "author": {
+    "name": "{{AUTHOR_NAME}}",
+    "email": "{{AUTHOR_EMAIL}}",
+    "url": "{{AUTHOR_URL}}"
+  },
+  "homepage": "{{HOMEPAGE_URL}}",
+  "repository": "{{REPOSITORY_URL}}",
+  "license": "{{LICENSE}}",
+  "keywords": [
+    "{{KEYWORD_ONE}}",
+    "{{KEYWORD_TWO}}",
+    "{{KEYWORD_THREE}}"
+  ],
+  "skills": "{{SKILLS_PATH}}",
+  "interface": {
+    "displayName": "{{DISPLAY_NAME}}",
+    "shortDescription": "{{SHORT_DESCRIPTION}}",
+    "longDescription": "{{LONG_DESCRIPTION}}",
+    "developerName": "{{DEVELOPER_NAME}}",
+    "category": "{{CATEGORY}}",
+    "capabilities": [
+      "{{CAPABILITY_ONE}}",
+      "{{CAPABILITY_TWO}}",
+      "{{CAPABILITY_THREE}}"
+    ],
+    "websiteURL": "{{WEBSITE_URL}}",
+    "privacyPolicyURL": "{{PRIVACY_POLICY_URL}}",
+    "termsOfServiceURL": "{{TERMS_OF_SERVICE_URL}}",
+    "defaultPrompt": [
+      "{{DEFAULT_PROMPT_ONE}}",
+      "{{DEFAULT_PROMPT_TWO}}",
+      "{{DEFAULT_PROMPT_THREE}}"
+    ],
+    "brandColor": "{{BRAND_COLOR_HEX}}",
+    "composerIcon": "{{COMPOSER_ICON_PATH}}",
+    "logo": "{{LOGO_PATH}}",
+    "screenshots": [
+      "{{SCREENSHOT_ONE_PATH}}",
+      "{{SCREENSHOT_TWO_PATH}}",
+      "{{SCREENSHOT_THREE_PATH}}"
+    ]
+  }
+}
